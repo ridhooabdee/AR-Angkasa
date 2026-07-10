@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59616aaee24d55144ae584c07f7b9b2e, type: 3}
+  m_Name: Data_2_Venus
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetData
+  namaPlanet: Venus
+  deskripsi: "Venus adalah planet kedua terdekat dari Matahari yang sering dijuluki
+    sebagai \"kembaran Bumi\" karena ukuran dan gravitasinya yang mirip. Meski demikian,
+    Venus adalah tempat terpanas di tata surya dengan suhu mencapai 470\xB0 C akibat
+    efek rumah kaca ekstrem dari atmosfer asam sulfat yang tebal."
+  model3D: {fileID: 6362101076344374909, guid: 87d94d8a15a72164eb7003209348e51d, type: 3}

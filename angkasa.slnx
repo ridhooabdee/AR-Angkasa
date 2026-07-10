@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Project Path="VuforiaPackageTests.csproj" />
+  <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="VuforiaEditorScripts.csproj" />
+  <Project Path="VuforiaScripts.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>

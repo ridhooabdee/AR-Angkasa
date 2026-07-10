@@ -1,0 +1,5 @@
+using UnityEngine;using UnityEngine.SceneManagement;using UnityEngine.EventSystems;
+public class SolarSystemInputHandler : MonoBehaviour
+{public Camera cam;
+void Update(){bool tapped = false;Vector2 screenPos = Vector2.zero;if (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began){tapped = true;screenPos = Input.GetTouch(0).position;}else if (Input.GetMouseButtonDown(0)){tapped = true;screenPos = Input.mousePosition;}if (!tapped) return;
+if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()){return;}Ray ray = cam.ScreenPointToRay(screenPos);if (Physics.Raycast(ray, out RaycastHit hit, 500f)){PlanetSelectable planet = hit.collider.GetComponent<PlanetSelectable>();if (planet != null && planet.data != null){if (GameManager.Instance != null)GameManager.Instance.planetAktif = planet.data;SceneManager.LoadScene("InfoPlanet");}}}}

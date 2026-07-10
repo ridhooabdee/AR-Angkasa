@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59616aaee24d55144ae584c07f7b9b2e, type: 3}
+  m_Name: Data_8_Neptunus
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetData
+  namaPlanet: Neptunus
+  deskripsi: "Neptunus adalah planet kedelapan dan terjauh dalam Tata Surya kita.
+    Dikenal sebagai \"raksasa es\", planet ini memiliki atmosfer kaya metana yang
+    memberikan warna biru pekat yang khas. Karakteristik ekstremnya meliputi angin
+    tercepat di Tata Surya yang mencapai 2.100 km/jam dan suhu mencapai -218\xB0C."
+  model3D: {fileID: 1543668723066454195, guid: c721f2e3867339f439f4d7e654349670, type: 3}

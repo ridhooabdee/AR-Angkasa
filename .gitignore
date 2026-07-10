@@ -1,0 +1,15 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Bb]uild/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Jangan abaikan file meta
+!*.[Mm]eta
+
+# Sembunyikan file sistem OS
+.DS_Store
+Thumbs.db

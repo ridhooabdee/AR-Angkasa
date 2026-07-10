@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59616aaee24d55144ae584c07f7b9b2e, type: 3}
+  m_Name: Data_0_Matahari
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetData
+  namaPlanet: Matahari
+  deskripsi: Matahari adalah bintang pusat tata surya yang berupa bola gas raksasa
+    dan berpijar. Terdiri dari hidrogen dan helium, benda langit ini memiliki diameter
+    sekitar 1,4 juta kilometer dan berjarak rata-rata 150 juta kilometer dari Bumi.
+    Cahayanya membutuhkan waktu 8 menit 20 detik untuk sampai ke Bumi.
+  model3D: {fileID: 6843865678192945775, guid: c12eb7e273146404ea597fc70c9f382f, type: 3}

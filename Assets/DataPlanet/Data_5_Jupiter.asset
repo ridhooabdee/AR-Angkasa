@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59616aaee24d55144ae584c07f7b9b2e, type: 3}
+  m_Name: Data_5_Jupiter
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetData
+  namaPlanet: Jupiter
+  deskripsi: "Jupiter adalah planet kelima dari Matahari dan yang terbesar di Tata
+    Surya. Sebagai raksasa gas, diameternya mencapai 142.984 km atau \u2248 11 kali
+    lipat Bumi. Planet ini terkenal dengan Bintik Merah Besar (badai raksasa) dan
+    memiliki 95 bulan yang mengorbitnya."
+  model3D: {fileID: 7595182929286881766, guid: 7bd1ae00e30b53b45bfba30fac2a7428, type: 3}

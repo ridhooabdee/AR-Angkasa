@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59616aaee24d55144ae584c07f7b9b2e, type: 3}
+  m_Name: Data_TataSurya
+  m_EditorClassIdentifier: Assembly-CSharp::PlanetData
+  namaPlanet: Tata Surya
+  deskripsi: Tata surya adalah sistem benda langit yang berpusatnya adalah Matahari
+    dan semua objek yang terikat oleh gaya gravitasinya. Sistem ini meliputi delapan
+    planet, planet kerdil, satelit alami (bulan), asteroid, komet, serta debu antariksa
+    yang bergerak mengitari Matahari pada orbitnya masing-masing.
+  model3D: {fileID: 4210951376531397280, guid: 63b4ab21d239ace42ae4606bbd06f5c1, type: 3}
